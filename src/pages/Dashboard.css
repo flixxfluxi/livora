@@ -1,0 +1,38 @@
+.dashboard-root {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+}
+
+.dashboard-main-area {
+  flex: 1;
+  margin-left: 280px;
+  padding: 40px 0;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.loading-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  background: white;
+}
+
+@media (max-width: 1100px) {
+  .dashboard-main-area {
+    margin-left: 0;
+    padding: 20px 0;
+  }
+  .dashboard-container {
+    padding: 0 20px;
+  }
+}

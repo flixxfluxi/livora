@@ -1,0 +1,346 @@
+.verification-page {
+  min-height: 100vh;
+  background-color: #f7f7f7;
+  padding: 40px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.verification-container {
+  max-width: 500px !important;
+}
+
+.verification-card {
+  background: white;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-light);
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  background: #f0f0f0;
+  color: var(--text-main);
+}
+
+.progress-indicator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #eee;
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s;
+}
+
+.progress-dot.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 56, 92, 0.3);
+}
+
+.progress-line {
+  width: 30px;
+  height: 2px;
+  background: #eee;
+  transition: all 0.3s;
+}
+
+.progress-line.active {
+  background: var(--primary);
+}
+
+.role-toggle-wrapper {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.toggle-label {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-bottom: 12px;
+}
+
+.role-toggle {
+  display: flex;
+  background: #f0f0f0;
+  padding: 4px;
+  border-radius: 14px;
+  gap: 4px;
+}
+
+.role-toggle button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.role-toggle button.active {
+  background: white;
+  color: var(--text-main);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.role-toggle button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.step-content {
+  text-align: center;
+}
+
+.step-icon-main {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 56, 92, 0.1);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.step-content h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: var(--text-main);
+}
+
+.step-content p {
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.phone-input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 2px solid #eee;
+  border-radius: 16px;
+  padding: 4px 16px;
+  margin-bottom: 24px;
+  transition: all 0.2s;
+}
+
+.phone-input-wrapper:focus-within {
+  border-color: var(--primary);
+  background: white;
+}
+
+.country-code {
+  font-weight: 700;
+  color: var(--text-main);
+  margin-right: 12px;
+  padding-right: 12px;
+  border-right: 1px solid #eee;
+}
+
+.phone-input-wrapper input {
+  border: none;
+  padding: 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  outline: none;
+  width: 100%;
+}
+
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.otp-inputs input {
+  width: 48px;
+  height: 56px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.otp-inputs input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(255, 56, 92, 0.1);
+}
+
+.resend-link {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-weight: 600;
+  margin-top: 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.upload-card {
+  aspect-ratio: 1;
+  border: 2px dashed #eee;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #fafafa;
+}
+
+.upload-card:hover {
+  border-color: var(--primary);
+  background: rgba(255, 56, 92, 0.02);
+}
+
+.upload-card.success {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.05);
+  border-style: solid;
+}
+
+.upload-card span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.trust-info-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #f0fdf4;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  color: #166534;
+  font-size: 12px;
+}
+
+.verify-next-btn {
+  width: 100%;
+  padding: 16px !important;
+  border-radius: 14px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+}
+
+/* SUCCESS STEP */
+.success-badge-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 32px;
+}
+
+.badge-outer {
+  width: 100%;
+  height: 100%;
+  background: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse-success 2s infinite;
+}
+
+.badge-inner {
+  animation: scale-in 0.5s cubic-bezier(0.17, 0.67, 0.83, 0.67) forwards;
+}
+
+@keyframes pulse-success {
+  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+  70% { box-shadow: 0 0 0 20px rgba(16, 185, 129, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+@keyframes scale-in {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+.success-features {
+  background: #fafafa;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.feature-item:last-child {
+  margin-bottom: 0;
+}
+
+.feature-item span {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 480px) {
+  .verification-page {
+    padding: 20px 10px;
+  }
+  .verification-card {
+    padding: 24px;
+  }
+  .upload-grid {
+    gap: 12px;
+  }
+}
