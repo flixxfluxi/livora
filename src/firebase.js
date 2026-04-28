@@ -2,12 +2,13 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
 
+// Firebase configuration for Livora
 // TODO: Replace with your actual Firebase project configuration
 const firebaseConfig = {
   apiKey: "YOUR_API_KEY",
-  authDomain: "halwenmasr.firebaseapp.com",
-  projectId: "halwenmasr",
-  storageBucket: "halwenmasr.appspot.com",
+  authDomain: "livora-app.firebaseapp.com",
+  projectId: "livora-app",
+  storageBucket: "livora-app.appspot.com",
   messagingSenderId: "YOUR_SENDER_ID",
   appId: "YOUR_APP_ID"
 };

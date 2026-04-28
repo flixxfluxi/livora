@@ -11,7 +11,7 @@ import './Dashboard.css';
 const Dashboard = () => {
   const { user, isAuthenticated, role, loading } = useAuth();
 
-  if (loading) return <div className="loading-screen">Authenticating Livora Access...</div>;
+  if (loading) return <div className="loading-screen">Loading your Livora dashboard...</div>;
   if (!isAuthenticated) return <Navigate to="/login" />;
 
   const renderDashboard = () => {

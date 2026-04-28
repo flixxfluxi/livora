@@ -5,17 +5,20 @@ import {
 } from 'lucide-react';
 import { mockProperties } from '../../data/mockData';
 import { useTranslation } from '../../context/LanguageContext';
+import { useAuth } from '../../context/AuthContext';
 import AutoText from '../../components/AutoText';
 import './Dashboards.css';
 
 const BuyerDashboard = () => {
   const { formatPrice } = useTranslation();
-  const favorites = mockProperties.slice(0, 2);
+  const { user, savedProperties: savedIds } = useAuth();
+  const favorites = mockProperties.filter(p => savedIds.includes(p.id)).slice(0, 4);
+  const userName = user?.name || 'Buyer';
 
   return (
     <div className="buyer-dashboard">
       <div className="dashboard-header">
-        <h1><AutoText>Welcome back, Buyer</AutoText></h1>
+        <h1><AutoText>Welcome back, {userName}</AutoText></h1>
         <p className="text-light"><AutoText>Your luxury home search starts here.</AutoText></p>
       </div>
 

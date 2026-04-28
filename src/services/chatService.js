@@ -1,10 +1,10 @@
-import { 
-  collection, 
-  addDoc, 
-  query, 
-  where, 
-  orderBy, 
-  onSnapshot, 
+import {
+  collection,
+  addDoc,
+  query,
+  where,
+  orderBy,
+  onSnapshot,
   serverTimestamp,
   updateDoc,
   doc,
@@ -21,13 +21,13 @@ import { db } from '../firebase';
 export const getOrCreateChatThread = async (buyerId, sellerId, propertyId, propertyTitle) => {
   const chatsRef = collection(db, 'chats');
   const q = query(
-    chatsRef, 
+    chatsRef,
     where('propertyId', '==', propertyId),
     where('participants', 'array-contains', buyerId)
   );
-  
+
   const querySnapshot = await getDocs(q);
-  
+
   // Find if sellerId is also in participants (since array-contains only checks one)
   let existingChat = null;
   querySnapshot.forEach(doc => {
@@ -113,7 +113,7 @@ export const subscribeToUserChats = (userId, isAdmin, callback) => {
     q = query(chatsRef, orderBy('lastMessageTimestamp', 'desc'));
   } else {
     q = query(
-      chatsRef, 
+      chatsRef,
       where('participants', 'array-contains', userId),
       orderBy('lastMessageTimestamp', 'desc')
     );
